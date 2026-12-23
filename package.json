@@ -1,0 +1,16 @@
+{
+  "name": "microrealestate-playwright-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unofficial Playwright tests for the MicroRealEstate website",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.60.0",
+    "@types/node": "^24.12.4",
+    "typescript": "^5.9.3"
+  }
+}

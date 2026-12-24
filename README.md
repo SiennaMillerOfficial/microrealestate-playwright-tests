@@ -23,4 +23,6 @@ The tests run against the live website, so they use one worker to keep the load 
 
 ## Current tests
 
-- `tests/website/home.spec.ts`: the English home page loads with the right title, language and a main heading.
+- `tests/website/home.spec.ts`: the English home page loads with the right title, language and a main heading, and its main menu lists the four page sections.
+
+Page objects, which hold the shared locators, are in `pages/`.

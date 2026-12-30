@@ -14,4 +14,12 @@ export class HomePage {
   async open(language = 'en'): Promise<Response | null> {
     return this.page.goto(`/${language}/`);
   }
+
+  link(name: string): Locator {
+    return this.page.getByRole('link', { name, exact: true });
+  }
+
+  sectionHeading(id: string): Locator {
+    return this.page.locator(`#${id}`).getByRole('heading', { level: 2 });
+  }
 }

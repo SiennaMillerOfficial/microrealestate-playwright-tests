@@ -14,11 +14,12 @@ const externalLinks = [
 ];
 
 test('GitHub and Ko-fi links point to the right pages', async ({ page }) => {
-  await new HomePage(page).open();
+  const homePage = new HomePage(page);
+  await homePage.open();
 
   for (const { name, url, count } of externalLinks) {
     await test.step(name, async () => {
-      const links = page.getByRole('link', { name, exact: true });
+      const links = homePage.link(name);
       await expect(links).toHaveCount(count);
 
       for (const link of await links.all()) {
